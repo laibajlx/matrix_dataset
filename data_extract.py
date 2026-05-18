@@ -9,7 +9,7 @@ location_ratings = "data/ratings.csv"
 location_disney_output = "data/disney_matrix.csv"
 location_pixar_output = "data/pixar_matrix.csv"
 
-# Code below
+# put code below
 
 known_movies_pixar = {'Toy Story',
                       'Toy Story 2',
