@@ -134,6 +134,3 @@ disney_matrix_norm.to_csv(location_disney_output)
 
 exit(1)
 
-## TO READ matrices
-## pixar_matrix = pd.read_csv('pixar_matrix_normalized.csv', index_col=0)
-## disney_matrix = pd.read_csv('disney_matrix_normalized.csv', index_col=0)
